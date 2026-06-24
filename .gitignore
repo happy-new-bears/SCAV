@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Model checkpoints and large outputs
+*.pth
+*.h5
+checkpoints*/
+results/
+outputs/
+wandb/
+
+# Data
+data/
+seg_mask/

@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+
+# Data & checkpoints (provide separately, do not commit)
+data/
+checkpoints*/
+*.pth
+*.h5
+
+# Eval / visualization outputs
+eval_results*/
+results*/
+heatmap_vis/
