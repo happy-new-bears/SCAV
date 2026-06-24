@@ -37,7 +37,6 @@
 - [Pretrained checkpoints](#pretrained-checkpoints)
 - [Evaluation with pretrained weights](#evaluation-with-pretrained-weights)
 - [Training from scratch](#training-from-scratch)
-- [Results](#results)
 - [Citation](#citation)
 
 ---
@@ -202,29 +201,6 @@ python stage2_vggss/train.py \
 ```
 
 Add `--use_wandb` to enable Weights & Biases logging.
-
----
-
-## Results
-
-### Bounding-box evaluation
-
-| Method | Sup. | MUSIC-Duet CIoU@0.3 | MUSIC-Duet AUC | MUSIC-Duet CAP | VGGSound-Duet CIoU@0.3 | VGGSound-Duet AUC | VGGSound-Duet CAP |
-|--------|:----:|:-------------------:|:--------------:|:--------------:|:----------------------:|:-----------------:|:-----------------:|
-| DSOL (NeurIPS'20) | Self | 30.1 | 22.3 | — | 22.3 | 21.1 | — |
-| Mix-and-Localize (CVPR'22) | Self | 26.5 | 21.5 | 47.5 | 21.1 | 20.5 | 16.3 |
-| NoPrior (CVPR'24) | Self | 2.5 | 13.2 | 21.7 | 18.1 | 16.8 | 26.8 |
-| **SCAV (Ours)** | **Self** | **47.1** | **28.6** | **47.6** | **53.3** | **32.0** | **53.0** |
-
-### Segmentation-mask evaluation
-
-| Dataset | Method | Sup. | CAP | CIoU@0.1 | CIoU@0.3 | AUC |
-|---------|--------|:----:|:---:|:--------:|:--------:|:---:|
-| VGGSound-Instruments | Mix-and-Localize (CVPR'22) | Self | 21.5 | 73.2 | — | 15.6 |
-| VGGSound-Instruments | **SCAV (Ours)** | **Self** | **32.0** | **76.0** | — | **21.1** |
-| VGGSound-Duet^Mask | LVS (CVPR'21) | Self | 18.00 | 31.51 | 9.53 | 10.28 |
-| VGGSound-Duet^Mask | EZ-VSL (ECCV'22) | Self | 16.82 | 37.97 | 9.58 | 11.35 |
-| VGGSound-Duet^Mask | **SCAV (Ours)** | **Self** | **39.30** | **69.42** | **33.59** | **23.52** |
 
 ---
 

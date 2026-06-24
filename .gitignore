@@ -8,7 +8,6 @@ __pycache__/
 
 # Model checkpoints and large outputs
 *.pth
-*.h5
 checkpoints*/
 results/
 outputs/
