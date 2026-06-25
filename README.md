@@ -13,7 +13,7 @@
   <h3 align="center">
     ECCV 2026 &nbsp;|&nbsp;
     <a href="">📄 Paper</a> &nbsp;|&nbsp;
-    <a href="https://rathgrith.github.io/temp.github">🌐 Project Page</a> &nbsp;|&nbsp;
+    <a href="https://happy-new-bears.github.io/scav-project-page/">🌐 Project Page</a> &nbsp;|&nbsp;
     <a href="https://drive.google.com/drive/folders/1AyAUnO5YeJMECnRutgXqr249KqzpZB4o?usp=sharing">🔗 Checkpoints</a> &nbsp;|&nbsp;
     <a href="https://drive.google.com/file/d/1tYu-MAhG1El1kc8DE9UebSHeF8u9Ss-1/view?usp=sharing">🔗 VGGSound-Duet^Mask Dataset</a>
   </h3>
