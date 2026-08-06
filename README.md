@@ -12,10 +12,10 @@
   </p>
   <h3 align="center">
     ECCV 2026 &nbsp;|&nbsp;
-    <a href="">📄 Paper</a> &nbsp;|&nbsp;
+    <a href="https://happy-new-bears.github.io/scav-project-page/Han_ECCV_2026_CAMERA_READY.pdf">📄 Paper</a> &nbsp;|&nbsp;
     <a href="https://happy-new-bears.github.io/scav-project-page/">🌐 Project Page</a> &nbsp;|&nbsp;
-    <a href="https://drive.google.com/drive/folders/1AyAUnO5YeJMECnRutgXqr249KqzpZB4o?usp=sharing">🔗 Checkpoints</a> &nbsp;|&nbsp;
-    <a href="https://drive.google.com/file/d/1tYu-MAhG1El1kc8DE9UebSHeF8u9Ss-1/view?usp=sharing">🔗 VGGSound-Duet^Mask Dataset</a>
+    <a href="https://huggingface.co/lemonweed6312/SCAV">🔗 Checkpoints</a> &nbsp;|&nbsp;
+    <a href="https://huggingface.co/datasets/lemonweed6312/VGGSound-Duet-Mask">🔗 VGGSound-Duet^Mask Dataset</a>
   </h3>
 </p>
 
@@ -100,13 +100,13 @@ Scripts for extracting frames, audio, and optical flow from raw VGGSound videos 
 
 We introduce **VGGSound-Duet^Mask**, a pixel-precise version of the VGGSound-Duet benchmark with SAM-generated segmentation masks across 3,951 dual-source test pairs spanning 220 sound categories.
 
-Download: **[Google Drive](https://drive.google.com/file/d/1tYu-MAhG1El1kc8DE9UebSHeF8u9Ss-1/view?usp=sharing)**
+Download: **[Hugging Face](https://huggingface.co/datasets/lemonweed6312/VGGSound-Duet-Mask)**
 
 ---
 
 ## Pretrained checkpoints
 
-Download from Google Drive: **[best-stage1.pth and best-stage2.pth](https://drive.google.com/drive/folders/1AyAUnO5YeJMECnRutgXqr249KqzpZB4o?usp=sharing)**
+Download from Hugging Face: **[best-stage1.pth and best-stage2.pth](https://huggingface.co/lemonweed6312/SCAV)**
 
 | File | Stage | Description |
 |------|:-----:|-------------|
